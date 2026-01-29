@@ -3,9 +3,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>폼 태그 복습</title>
+    <title>폼 태그+css 복습</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Song+Myung&display=swap" rel="stylesheet">
+    <style>
+        body {background-color: beige; font-family: "Song Myung", serif;}
+        dt {color:blueviolet}
+        dd {color:chocolate}
+    </style>
 </head>
 <body>
-    
+    <div id="wrap">
+        <h1>설문조사</h1>
+        <form action="#" method="get">
+            <dl id="user_info">
+                <dt>이름</dt>
+                <dd>
+                    <input type="taxt" name="user_name" id="user_name">
+                </dd>
+                <dt>성별</dt>
+                <dd>
+                    <label for="male">남성</label>
+                    <input type="radio" name="gender" value="male" id="male">
+                    <label for="female">여성</label>
+                    <input type="radio" name="gender" value="female" id="female">
+                    <label for="none">공개안함</label>
+                    <input type="radio" name="gender" value="none" id="none">
+                </dd>
+                <dt>생년월일</dt>
+                <dd>
+                    <input type="date" name="user_birthday" id="user_birthday">
+                </dd>
+                <dt>이메일</dt>
+                <dd>
+                    <input type="email"> - 
+                    <select name="user_email">
+                        <option value="naver">naver.com</option>
+                        <option value="gamil">gmail.com</option>
+                    </select>
+                </dd>
+                <dt>취미</dt>
+                <dd>
+                    <label for="art">그림그리기</label>
+                    <input type="checkbox" name="art" id="art">
+                    <label for="book">책읽기</label>
+                    <input type="checkbox" name="book" id="book">
+                    <label for="run">달리기</label>
+                    <input type="checkbox" name="run" id="run">
+                </dd>
+        </dl>
+        </form>
+    </div>
 </body>
 </html>
